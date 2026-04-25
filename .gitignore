@@ -1,0 +1,11 @@
+# compiled files
+app
+*.exe
+*.out
+*.o
+
+# data
+data/transactions.json
+
+# optional (VS Code)
+.vscode/
